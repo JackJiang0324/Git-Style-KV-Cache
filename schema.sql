@@ -1,0 +1,12 @@
+
+CREATE DATABASE IF NOT EXISTS kvchat
+  DEFAULT CHARACTER SET utf8mb4
+  COLLATE utf8mb4_0900_ai_ci;
+
+USE kvchat;
+
+CREATE TABLE IF NOT EXISTS messages (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  role VARCHAR(16),
+  content TEXT
+);
